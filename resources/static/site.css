@@ -1,0 +1,13 @@
+/* Ajustes da versão estática (complementa curso.css) */
+.carregando { color: var(--suave); }
+.aviso-online { color: var(--suave); font-size: 13px; margin: 6px 0 0; }
+.markdown pre code { color: #e6edf3; }
+@media (max-width: 640px) {
+    .topo { padding: 12px 16px; }
+    .marca { font-size: 15px; }
+    .conteudo { padding: 24px 14px 48px; }
+    .hero h1 { font-size: 26px; }
+    .licao h1 { font-size: 26px; }
+    .bloco { padding: 16px; }
+    .paginacao { flex-direction: column; }
+}
